@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bōc</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero__inner">
+          <h1>Bōc</h1>
+          <p>Why use Latinate word when Anglo-Saxon word do trick?</p>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="panel">
+          <div class="panel__header">
+            <h2>Input</h2>
+            <div class="status" id="status">Loading lexicon…</div>
+          </div>
+          <textarea
+            id="input"
+            placeholder="Paste or type your text here"
+            rows="7"
+          ></textarea>
+          <div class="panel__actions">
+            <button id="analyze" disabled>Analyze</button>
+            <button id="clear" class="ghost">Clear</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel__header">
+            <h2>Highlights</h2>
+            <div class="legend">
+              <span class="swatch germanic">Germanic</span>
+              <span class="swatch loan">Latin/French/Greek</span>
+              <span class="swatch unclear">Mixed/Unknown</span>
+            </div>
+          </div>
+          <div id="highlighted" class="output"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="tooltip" class="tooltip" aria-hidden="true"></div>
+
+    <script src="lib/lemmatizer.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
